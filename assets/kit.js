@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Keñse",
-   "kh1": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
-   "kh2": "Rekorddik hosul toguz ayda ayıl charba önümün IS 6,1 milliardga jetkirdi",
-   "kh3": "Ishkanalardın sanagı bashtaldı"
+   "kh1": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+   "kh2": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
+   "kh3": "Rekorddik hosul toguz ayda ayıl charba önümün IS 6,1 milliardga jetkirdi"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "Управление",
-   "kh1": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны",
-   "kh2": "Рекордный урожай поднял объём сельхозпродукции ОЭЗ Ирад до 6,1 млрд сомов за девять месяцев",
-   "kh3": "Началась перепись хозяйствующих субъектов"
+   "kh1": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек",
+   "kh2": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны",
+   "kh3": "Рекордный урожай поднял объём сельхозпродукции ОЭЗ Ирад до 6,1 млрд сомов за девять месяцев"
   }
  }
 });
