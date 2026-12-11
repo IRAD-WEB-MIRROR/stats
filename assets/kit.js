@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Keñse",
-   "kh1": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
-   "kh2": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
-   "kh3": "Rekorddik hosul toguz ayda ayıl charba önümün IS 6,1 milliardga jetkirdi"
+   "kh1": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
+   "kh2": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+   "kh3": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "Управление",
-   "kh1": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек",
-   "kh2": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны",
-   "kh3": "Рекордный урожай поднял объём сельхозпродукции ОЭЗ Ирад до 6,1 млрд сомов за девять месяцев"
+   "kh1": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство",
+   "kh2": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек",
+   "kh3": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
   }
  }
 });
